@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: mcp-obs
+Version: 0.1.0
+Summary: MCP server for observability (VictoriaLogs + VictoriaTraces)
+Requires-Python: >=3.14
+Requires-Dist: httpx
+Requires-Dist: mcp
+Requires-Dist: pydantic
+Requires-Dist: pydantic-settings

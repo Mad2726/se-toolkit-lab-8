@@ -1,0 +1,10 @@
+pyproject.toml
+src/mcp_obs/__init__.py
+src/mcp_obs/observability.py
+src/mcp_obs/server.py
+src/mcp_obs/settings.py
+src/mcp_obs.egg-info/PKG-INFO
+src/mcp_obs.egg-info/SOURCES.txt
+src/mcp_obs.egg-info/dependency_links.txt
+src/mcp_obs.egg-info/requires.txt
+src/mcp_obs.egg-info/top_level.txt

@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "./workspace",
+      "model": "qwen3-coder-plus",
+      "provider": "custom"
+    }
+  },
+  "providers": {
+    "custom": {
+      "apiKey": "sk-38c3abc25e094a9d8f25792c250b4d79",
+      "apiBase": "http://localhost:42005/v1"
+    }
+  },
+  "tools": {
+    "mcpServers": {
+      "lms": {
+        "command": "python",
+        "args": ["-m", "mcp_lms"],
+        "env": {
+          "NANOBOT_LMS_BACKEND_URL": "http://localhost:42002",
+          "NANOBOT_LMS_API_KEY": "lab8-secret-key-2026"
+        }
+      }
+    }
+  }
+}
